@@ -33760,7 +33760,7 @@ const data = [
     "yt_id": "r0F83sMAjJ4"
   },
   {
-    "title": "Hark The Herald Angeles Sing (And Joyfully Sail)",
+    "title": "Hark The Herald Angels Sing (And Joyfully Sail)",
     "artist": "Ethan Mathias",
     "year": 2024,
     "episode": "YONP169",
